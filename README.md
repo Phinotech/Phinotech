@@ -14,10 +14,14 @@
 
 </div>
 
+<img width="100%" src="./assets/divider.svg" alt=""/>
+
 ## 🚀 About Us
 
 > **Technology &amp; IT services company from West Bengal, India** 🇮🇳<br>
 > Laptop, desktop and chip-level repair, remote support across India, and exploring AI &amp; emerging tech.
+
+<img width="100%" src="./assets/divider.svg" alt=""/>
 
 ## 🛠️ Our Services
 
@@ -40,11 +44,15 @@
 
 </div>
 
+<img width="100%" src="./assets/divider.svg" alt=""/>
+
 ## 💻 Technology &amp; Tools
 
 <div align="center">
 <img src="https://skillicons.dev/icons?i=windows,linux,html,css,js,python,bootstrap,wordpress,github,vscode&perline=10" alt="Tools"/>
 </div>
+
+<img width="100%" src="./assets/divider.svg" alt=""/>
 
 ## 🧭 What Drives Us
 
@@ -55,6 +63,8 @@
 </tr>
 </table>
 
+<img width="100%" src="./assets/divider.svg" alt=""/>
+
 ## 📊 GitHub Activity
 
 <div align="center">
@@ -62,6 +72,8 @@
 <img width="49%" src="https://streak-stats.demolab.com?user=Phinotech&theme=tokyonight&hide_border=true" alt="Streak"/>
 <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Phinotech&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
 </div>
+
+<img width="100%" src="./assets/divider.svg" alt=""/>
 
 ## 🤝 Connect With Us
 

@@ -1,108 +1,83 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003b80,100:00cfff&height=220&section=header&text=Phinotech&fontSize=75&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Professional%20IT%20Services&descAlignY=60&descSize=22"/>
+<img width="100%" src="./assets/banner.svg" alt="Phinotech"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00A8FF&center=true&vCenter=true&width=700&lines=Welcome+to+Phinotech;Professional+IT+Support;Technology+%26+Innovation;Laptop+%26+Desktop+Repair;Remote+IT+Support+Across+India)](https://www.phinotech.in)
+<a href="https://www.phinotech.in"><img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&color=00A8FF&center=true&vCenter=true&width=700&lines=Welcome+to+Phinotech;Laptop+%26+Desktop+Repair;Chip-Level+Hardware+Repair;Remote+IT+Support+Across+India" alt="Phinotech services"/></a>
 
-[![Website](https://img.shields.io/badge/🌐_Website-Visit_Now-0066FF?style=for-the-badge)](https://www.phinotech.in)
-[![Email](https://img.shields.io/badge/📧_Email-Contact_Us-FF4444?style=for-the-badge)](mailto:info@phinotech.in)
-[![Support](https://img.shields.io/badge/🎫_Support-Raise_Ticket-00B894?style=for-the-badge)](https://www.phinotech.in/p/ticket-system.html)
+<a href="https://www.phinotech.in"><img src="https://img.shields.io/badge/Visit_Website-0066FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Website"/></a>
+<a href="mailto:info@phinotech.in"><img src="https://img.shields.io/badge/Email_Us-FF4444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Us"/></a>
+<a href="https://www.phinotech.in/p/ticket-system.html"><img src="https://img.shields.io/badge/Raise_Ticket-00B894?style=for-the-badge" alt="Raise Ticket"/></a>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Phinotech&label=Profile%20Visitors&color=007BFF&style=flat-square)
-
-</div>
-
----
-
-## 🚀 About Phinotech
-
-- 🏢 Professional Technology & IT Services Company
-- 💻 Laptop & Desktop Repair Specialist
-- 🔧 Chip-Level Hardware Repair
-- 🌐 Remote IT Support Across India
-- 🤖 Exploring AI & Emerging Technologies
-- 📍 West Bengal, India
-- 🇮🇳 Made in India
-
----
-
-## 🛠️ Our Professional Services
-
-| Service | Description |
-|---|---|
-| 💻 Laptop Repair | Hardware & Software |
-| 🔬 Chip-Level Repair | Motherboard Repair |
-| 🖥️ Desktop Support | Installation & Maintenance |
-| ⚙️ Windows Installation | OS & Software Setup |
-| 🌐 Networking | LAN & Wi-Fi Support |
-| 🖨️ Printer Support | Installation & Troubleshooting |
-| ☁️ Remote IT Support | Online Assistance |
-| 🏢 Business IT | Corporate IT Solutions |
-
----
-
-## 💻 Technology & Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=windows,html,css,js,github,vscode,linux,python,bootstrap,wordpress&perline=10"/>
+<img src="https://img.shields.io/badge/GeM-Government_Marketplace-1d4ed8?style=flat-square" alt="GeM-Government Marketplace"/>
+<img src="https://img.shields.io/badge/MSME-Registered-047857?style=flat-square" alt="MSME-Registered"/>
+<img src="https://komarev.com/ghpvc/?username=Phinotech&label=Visitors&color=007BFF&style=flat-square" alt="Profile visitors"/>
 
 </div>
 
----
+## 🚀 About Us
 
-## 🎯 Our Mission
+> **Technology &amp; IT services company from West Bengal, India** 🇮🇳<br>
+> Laptop, desktop and chip-level repair, remote support across India, and exploring AI &amp; emerging tech.
 
-To deliver reliable, affordable and professional technology solutions to everyone across India.
-
-## 🌍 Our Vision
-
-To become a globally trusted technology company and build innovative IT solutions for the future.
-
----
-
-## 📊 GitHub Statistics
+## 🛠️ Our Services
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Phinotech&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-
-<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Phinotech&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=Phinotech&theme=tokyonight&hide_border=true&background=0D1117"/>
+<table>
+<tr>
+<td align="center" width="25%"><h2>💻</h2><b>Laptop Repair</b><br><sub>Hardware &amp; Software</sub></td>
+<td align="center" width="25%"><h2>🔬</h2><b>Chip-Level Repair</b><br><sub>Motherboard Repair</sub></td>
+<td align="center" width="25%"><h2>🖥️</h2><b>Desktop Support</b><br><sub>Installation &amp; Maintenance</sub></td>
+<td align="center" width="25%"><h2>⚙️</h2><b>Windows Installation</b><br><sub>OS &amp; Software Setup</sub></td>
+</tr>
+<tr>
+<td align="center" width="25%"><h2>🌐</h2><b>Networking</b><br><sub>LAN &amp; Wi-Fi Support</sub></td>
+<td align="center" width="25%"><h2>🖨️</h2><b>Printer Support</b><br><sub>Setup &amp; Troubleshooting</sub></td>
+<td align="center" width="25%"><h2>☁️</h2><b>Remote IT Support</b><br><sub>Online Assistance</sub></td>
+<td align="center" width="25%"><h2>🏢</h2><b>Business IT</b><br><sub>Corporate IT Solutions</sub></td>
+</tr>
+</table>
 
 </div>
 
----
-
-## 🤝 Connect With Phinotech
+## 💻 Technology &amp; Tools
 
 <div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/phinotech)
-
-[![Instagram](https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/phinotech)
-
-[![Facebook](https://img.shields.io/badge/Facebook-Follow-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/phinotech)
-
-[![YouTube](https://img.shields.io/badge/YouTube-Subscribe-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@phinotech)
-
+<img src="https://skillicons.dev/icons?i=windows,linux,html,css,js,python,bootstrap,wordpress,github,vscode&perline=10" alt="Tools"/>
 </div>
 
----
+## 🧭 What Drives Us
+
+<table>
+<tr>
+<td width="50%" valign="top"><h3>🎯 Mission</h3>To deliver reliable, affordable and professional technology solutions to everyone across India.</td>
+<td width="50%" valign="top"><h3>🌍 Vision</h3>To become a globally trusted technology company and build innovative IT solutions for the future.</td>
+</tr>
+</table>
+
+## 📊 GitHub Activity
+
+<div align="center">
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Phinotech&show_icons=true&theme=tokyonight&hide_border=true" alt="Stats"/>
+<img width="49%" src="https://streak-stats.demolab.com?user=Phinotech&theme=tokyonight&hide_border=true" alt="Streak"/>
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Phinotech&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+</div>
+
+## 🤝 Connect With Us
 
 <div align="center">
 
-### ⚡ PHINOTECH
+<a href="https://www.linkedin.com/company/phinotech"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://www.instagram.com/phinotech"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+<a href="https://www.facebook.com/phinotech"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+<a href="https://www.youtube.com/@phinotech"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
 
 **Technology • Innovation • Excellence**
 
-🌐 [www.phinotech.in](https://www.phinotech.in)
+🌐 [www.phinotech.in](https://www.phinotech.in) &nbsp;|&nbsp; 📧 info@phinotech.in
 
-📧 info@phinotech.in
+<img width="100%" src="./assets/footer.svg" alt=""/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003b80,100:00cfff&height=120&section=footer"/>
-
-© 2026 Phinotech. All Rights Reserved.
+<sub>© 2026 Phinotech. All Rights Reserved.</sub>
 
 </div>
